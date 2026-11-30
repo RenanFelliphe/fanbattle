@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://df1y7t0mybkqx"]
+
+[ext_resource type="PackedScene" uid="uid://bxgwumv723bt5" path="res://scenes/Fighter.tscn" id="1_pjjud"]
+[ext_resource type="Script" uid="uid://dq35pnxtp471y" path="res://scripts/Superman.gd" id="2_shi0e"]
+
+[node name="Superman" unique_id=1489676738 instance=ExtResource("1_pjjud")]
+script = ExtResource("2_shi0e")

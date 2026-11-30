@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/Fight.gd" id="1"]
+
+[node name="Fight" type="Node2D"]
+script = ExtResource("1")
+
+[node name="ArenaSlot" type="Node2D" parent="."]
+
+[node name="FightersSlot" type="Node2D" parent="."]

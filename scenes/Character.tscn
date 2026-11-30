@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://em8dm17d63cf"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_lghdo"]
+
+[node name="character" type="AnimatedSprite2D" unique_id=1915207037]
+sprite_frames = SubResource("SpriteFrames_lghdo")

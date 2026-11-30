@@ -1,0 +1,45 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/arenas/Arena.tscn" id="1"]
+[ext_resource type="Texture2D" path="res://assets/arenas/budokai.png" id="2"]
+
+[sub_resource type="RectangleShape2D" id="Shape_p1"]
+size = Vector2(97, 6)
+
+[sub_resource type="RectangleShape2D" id="Shape_p2"]
+size = Vector2(96, 6)
+
+[sub_resource type="RectangleShape2D" id="Shape_p3"]
+size = Vector2(96, 6)
+
+[node name="Budokai" instance=ExtResource("1")]
+
+[node name="Background" parent="." index="0"]
+texture = ExtResource("2")
+
+[node name="Floor" parent="." index="1"]
+position = Vector2(240, 358)
+
+[node name="Platform1" parent="." index="4"]
+position = Vector2(78.5, 130)
+
+[node name="CollisionShape2D" parent="Platform1" index="0"]
+shape = SubResource("Shape_p1")
+
+[node name="Platform2" parent="." index="5"]
+position = Vector2(402, 130)
+
+[node name="CollisionShape2D" parent="Platform2" index="0"]
+shape = SubResource("Shape_p2")
+
+[node name="Platform3" parent="." index="6"]
+position = Vector2(238, 152)
+
+[node name="CollisionShape2D" parent="Platform3" index="0"]
+shape = SubResource("Shape_p3")
+
+[node name="Spawn1" parent="." index="7"]
+position = Vector2(140, 208)
+
+[node name="Spawn2" parent="." index="8"]
+position = Vector2(340, 208)

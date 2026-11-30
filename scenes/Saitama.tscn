@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cu3dscv1ijxgp"]
+
+[ext_resource type="PackedScene" uid="uid://bxgwumv723bt5" path="res://scenes/Fighter.tscn" id="1_qqm6v"]
+[ext_resource type="Script" uid="uid://dvur8shkkmdf8" path="res://scripts/Saitama.gd" id="2_uaa1d"]
+
+[node name="Saitama" unique_id=1489676738 instance=ExtResource("1_qqm6v")]
+script = ExtResource("2_uaa1d")
