@@ -1,7 +1,9 @@
+## A versão atual é a que foi feita no dia 27/11/2026. Ainda com a estrutura que o CLAUDE fez. Não consegui consertar e "desmigrar" tudo que ele fez em código para nós, cenas e sprites a tempo.
+
 # Fanbattle — Defenda o seu personagem favorito
 
 > Documento vivo. Versão **0.14** — 29/11/2026. Prazo: 00h de hoje. Tempo disponível: 4h.
-> Engine: Godot 4.x (versão exata: **em aberto**).
+> Engine: Godot 4.7.
 
 ---
 
